@@ -1,17 +1,5 @@
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio12.dart';
-import 'package:flutter/material.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio10.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio13.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio2.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio3.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio4.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio5.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio6.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio7.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio8.dart';
-import 'package:juan_gomez_flutter_proyecto/screens/ejercicio9.dart';
-
-import 'ejercicio1.dart';
+import 'package:juan_gomez_flutter_proyecto/screens/ejercicios.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -26,7 +14,10 @@ class MenuLateral extends StatelessWidget {
           DrawerHeader(
             child: Column(
               children: [
-                Text("Ejercicios",style: Theme.of(context).textTheme.titleLarge,),
+                Text(
+                  "Ejercicios",
+                  style: Theme.of(context).textTheme.titleLarge,
+                ),
                 Image.asset(
                   'assets/imagenDrawer.png',
                   width: 1000,
@@ -138,22 +129,32 @@ class MenuLateral extends StatelessWidget {
             },
           ),
 
+          ListTile(
+            title: const Text("Ejercicio 11"),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context)
+                  .push(MaterialPageRoute(builder: (context) => ejercicio11()));
+            },
+          ),
+
           // Ejercicio 11
           ListTile(
             title: const Text("Ejercicio 12"),
-            onTap: (){
+            onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(builder: (context)=>ejercicio12()));
+              Navigator.of(context)
+                  .push(MaterialPageRoute(builder: (context) => ejercicio12()));
             },
           ),
-          
-          
-           // Ejercicio 13
+
+          // Ejercicio 13
           ListTile(
             title: const Text("Ejercicio 13"),
-            onTap: (){
+            onTap: () {
               Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(builder: (context)=>ejercicio13()));
+              Navigator.of(context)
+                  .push(MaterialPageRoute(builder: (context) => ejercicio13()));
             },
           ),
         ],

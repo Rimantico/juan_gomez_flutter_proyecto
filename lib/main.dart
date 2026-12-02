@@ -1,4 +1,5 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:flutter/widgets.dart';
 
 import './screens/menu_lateral.dart';
 import 'themes/app_theme.dart';

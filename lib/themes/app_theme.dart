@@ -1,8 +1,7 @@
-import 'package:flutter/material.dart';
-
+import 'package:material_ui/material_ui.dart';
 class AppTheme {
   static final ThemeData tema = ThemeData(
-    scaffoldBackgroundColor: Colors.blueGrey,
+    scaffoldBackgroundColor: Colors.white30,
 
     textTheme: const TextTheme(
       bodyMedium: TextStyle(

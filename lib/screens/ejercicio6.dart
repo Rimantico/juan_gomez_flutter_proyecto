@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:textf/textf.dart';
+import 'package:flutter/widgets.dart';
 
 class ejercicio6 extends StatelessWidget {
   const ejercicio6({super.key});
