@@ -1,5 +1,4 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter/widgets.dart';
 class ejercicio2 extends StatelessWidget {
   const ejercicio2({super.key});
 

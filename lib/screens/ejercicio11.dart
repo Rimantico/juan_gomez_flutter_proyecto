@@ -6,7 +6,6 @@ import 'package:juan_gomez_flutter_proyecto/screens/ejercicio11/informacion_perf
 import 'package:juan_gomez_flutter_proyecto/screens/ejercicio11/navegacion_perfil.dart';
 import 'package:juan_gomez_flutter_proyecto/screens/ejercicio11/publicaciones_perfil.dart';
 import 'ejercicio11/cabecera_perfil.dart';
-import 'package:flutter/widgets.dart';
 class ejercicio11 extends StatelessWidget {
   const ejercicio11({super.key});
 
